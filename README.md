@@ -45,7 +45,7 @@ npm test
 npm run build    # a static site in dist/, for any host and any folder
 ```
 
-| | |
+| Folder | What's in it |
 |---|---|
 | `src/layouts` | What each key types, and the order the letters are taught. Everything else reads these files. |
 | `src/content` | Words and sentences, with vowel marks and meanings. |
