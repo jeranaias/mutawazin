@@ -1,0 +1,63 @@
+// Mutawazin, a balanced Arabic layout designed in 2020 by Abd al-Rahman Latif:
+// https://github.com/orchard0/Mutawazin-Arabic-keyboard
+// Shared under the GNU General Public License, version 3: https://www.gnu.org/licenses/gpl-3.0.html
+// This file was made in December 2026 from the designer's picture and Linux file. Western digits were added.
+//
+// For each key: plain, Shift, AltGr, Shift and AltGr.
+default partial alphanumeric_keys
+xkb_symbols "mutawazin" {
+
+    name[Group1]= "Arabic (Mutawazin)";
+
+    key.type[Group1]= "FOUR_LEVEL";
+
+    key <AE01> {[ U0661, U0021, U0031, NoSymbol ]};  // Digit1
+    key <AE02> {[ U0662, U0040, U0032, NoSymbol ]};  // Digit2
+    key <AE03> {[ U0663, U0023, U0033, NoSymbol ]};  // Digit3
+    key <AE04> {[ U0664, U0024, U0034, NoSymbol ]};  // Digit4
+    key <AE05> {[ U0665, U066A, U0035, NoSymbol ]};  // Digit5
+    key <AE06> {[ U0666, U005E, U0036, NoSymbol ]};  // Digit6
+    key <AE07> {[ U0667, U0026, U0037, NoSymbol ]};  // Digit7
+    key <AE08> {[ U0668, U002A, U0038, NoSymbol ]};  // Digit8
+    key <AE09> {[ U0669, U0029, U0039, NoSymbol ]};  // Digit9
+    key <AE10> {[ U0660, U0028, U0030, NoSymbol ]};  // Digit0
+    key <AE11> {[ U002D, U005F, NoSymbol, NoSymbol ]};  // Minus
+    key <AE12> {[ U003D, U002B, NoSymbol, NoSymbol ]};  // Equal
+    key <AD01> {[ U0634, U0634, NoSymbol, NoSymbol ]};  // KeyQ
+    key <AD02> {[ U0639, U063A, NoSymbol, NoSymbol ]};  // KeyW
+    key <AD03> {[ U062F, U064F, NoSymbol, NoSymbol ]};  // KeyE
+    key <AD04> {[ U0629, U064C, NoSymbol, NoSymbol ]};  // KeyR
+    key <AD05> {[ U062E, U0652, NoSymbol, NoSymbol ]};  // KeyT
+    key <AD06> {[ U0635, U0635, NoSymbol, NoSymbol ]};  // KeyY
+    key <AD07> {[ U0643, U0643, U06A9, U06AF ]};  // KeyU
+    key <AD08> {[ U0642, U00BB, U203A, NoSymbol ]};  // KeyI
+    key <AD09> {[ U0633, U00AB, U2039, NoSymbol ]};  // KeyO
+    key <AD10> {[ U062D, U061B, NoSymbol, NoSymbol ]};  // KeyP
+    key <AD11> {[ U005D, U007D, NoSymbol, NoSymbol ]};  // BracketLeft
+    key <AD12> {[ U005B, U007B, NoSymbol, NoSymbol ]};  // BracketRight
+    key <AC01> {[ U0648, U0624, NoSymbol, NoSymbol ]};  // KeyA
+    key <AC02> {[ U062A, U062B, NoSymbol, NoSymbol ]};  // KeyS
+    key <AC03> {[ U0644, U064E, NoSymbol, NoSymbol ]};  // KeyD
+    key <AC04> {[ U0645, U064B, NoSymbol, NoSymbol ]};  // KeyF
+    key <AC05> {[ U0630, U0651, NoSymbol, NoSymbol ]};  // KeyG
+    key <AC06> {[ U0649, U0622, U0653, NoSymbol ]};  // KeyH
+    key <AC07> {[ U064A, U0626, NoSymbol, NoSymbol ]};  // KeyJ
+    key <AC08> {[ U0627, U0621, U0670, NoSymbol ]};  // KeyK
+    key <AC09> {[ U0631, U0632, NoSymbol, NoSymbol ]};  // KeyL
+    key <AC10> {[ U0646, U003A, NoSymbol, NoSymbol ]};  // Semicolon
+    key <AC11> {[ U0027, U0022, NoSymbol, NoSymbol ]};  // Quote
+    key <TLDE> {[ U0060, U007E, NoSymbol, NoSymbol ]};  // Backquote
+    key <BKSL> {[ U005C, U007C, NoSymbol, NoSymbol ]};  // Backslash
+    key <AB01> {[ U062C, U062C, U0686, NoSymbol ]};  // KeyZ
+    key <AB02> {[ U0637, U0638, NoSymbol, NoSymbol ]};  // KeyX
+    key <AB03> {[ U0628, U0650, U067E, NoSymbol ]};  // KeyC
+    key <AB04> {[ U0641, U064D, U06A4, NoSymbol ]};  // KeyV
+    key <AB05> {[ U0636, U0636, NoSymbol, NoSymbol ]};  // KeyB
+    key <AB06> {[ U0623, U0625, U0654, U0655 ]};  // KeyN
+    key <AB07> {[ U0647, U0640, NoSymbol, NoSymbol ]};  // KeyM
+    key <AB08> {[ U060C, U003E, NoSymbol, NoSymbol ]};  // Comma
+    key <AB09> {[ U002E, U003C, NoSymbol, NoSymbol ]};  // Period
+    key <AB10> {[ U002F, U061F, NoSymbol, NoSymbol ]};  // Slash
+
+    include "level3(ralt_switch)"
+};

@@ -1,0 +1,2 @@
+# The files people install must keep the exact bytes the script writes.
+public/downloads/* -text

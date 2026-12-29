@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mutawazin: learn to type Arabic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Learn to touch-type Arabic in your browser, on the standard keyboard or on Mutawazin, a layout that shares the work evenly between your hands." />
+    <link rel="canonical" href="https://jeranaias.github.io/mutawazin/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mutawazin" />
+    <meta property="og:url" content="https://jeranaias.github.io/mutawazin/" />
+    <meta property="og:title" content="Mutawazin: learn to type Arabic" />
+    <meta property="og:description" content="Learn to touch-type Arabic in your browser. Free, with nothing to install and no account." />
+    <meta property="og:image" content="https://jeranaias.github.io/mutawazin/share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="An Arabic proverb, half typed in gold and blue, above a keyboard with the next key lit." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#08090e" />
+    <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preload" href="./fonts/sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Before the first paint, so that a light page doesn't open dark.
+      try { document.documentElement.dataset.theme = JSON.parse(localStorage.mutawazin).theme ?? "dark"; } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Mutawazin needs JavaScript to read your keyboard.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

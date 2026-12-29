@@ -1,0 +1,103 @@
+{
+ "words": 58885,
+ "coverage": 91,
+ "layouts": {
+  "arabic101": {
+   "left": 40.0,
+   "right": 60.0,
+   "homeRow": 61.0,
+   "resting": 34.1,
+   "shift": 3.2,
+   "little": 12.8,
+   "repeats": 7.0,
+   "travel": 74.0
+  },
+  "mac": {
+   "left": 42.8,
+   "right": 57.2,
+   "homeRow": 60.7,
+   "resting": 33.5,
+   "shift": 5.0,
+   "little": 10.5,
+   "repeats": 9.7,
+   "travel": 74.2
+  },
+  "mutawazin": {
+   "left": 50.0,
+   "right": 50.0,
+   "homeRow": 63.6,
+   "resting": 59.6,
+   "shift": 3.5,
+   "little": 14.9,
+   "repeats": 4.1,
+   "travel": 42.0
+  }
+ },
+ "second": {
+  "words": 107291,
+  "layouts": {
+   "arabic101": {
+    "left": 40.2,
+    "right": 59.8,
+    "homeRow": 56.2,
+    "resting": 31.1,
+    "shift": 4.7,
+    "little": 12.0,
+    "repeats": 7.1,
+    "travel": 77.3
+   },
+   "mac": {
+    "left": 43.5,
+    "right": 56.5,
+    "homeRow": 55.3,
+    "resting": 30.4,
+    "shift": 6.2,
+    "little": 8.9,
+    "repeats": 9.4,
+    "travel": 77.3
+   },
+   "mutawazin": {
+    "left": 50.1,
+    "right": 49.9,
+    "homeRow": 59.9,
+    "resting": 55.7,
+    "shift": 4.1,
+    "little": 16.2,
+    "repeats": 5.1,
+    "travel": 46.5
+   }
+  },
+  "vowelled": {
+   "arabic101": {
+    "left": 67.6,
+    "right": 32.4,
+    "homeRow": 40.1,
+    "resting": 16.3,
+    "shift": 49.0,
+    "little": 38.2,
+    "repeats": 5.1,
+    "travel": 85.7
+   },
+   "mac": {
+    "left": 58.9,
+    "right": 41.1,
+    "homeRow": 29.5,
+    "resting": 16.3,
+    "shift": 49.9,
+    "little": 25.5,
+    "repeats": 7.5,
+    "travel": 90.7
+   },
+   "mutawazin": {
+    "left": 73.3,
+    "right": 26.7,
+    "homeRow": 55.8,
+    "resting": 29.8,
+    "shift": 48.8,
+    "little": 8.6,
+    "repeats": 7.5,
+    "travel": 53.5
+   }
+  }
+ }
+}
