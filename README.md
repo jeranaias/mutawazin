@@ -32,7 +32,7 @@ Measured over 58,885 of the most frequent Arabic words, weighted by frequency, w
 
 The balance is for ordinary writing. All eight vowel marks are typed by the left hand with Shift, on both layouts, so in fully vowelled text the left hand types 73 of every 100 characters on Mutawazin and 68 on the standard layout, and one finger hits two keys in a row 47% more often on Mutawazin.
 
-`python scripts/measure.py tashkeela_test.txt` reproduces every figure. The second text is [this part of the Tashkeela corpus](https://github.com/jeranaias/harakat/blob/main/benchmarks/tashkeela_test.txt).
+`python scripts/measure.py test.txt` reproduces every figure. The second text is [`test.txt`](https://github.com/AliOsm/arabic-text-diacritization/blob/master/dataset/test.txt) from a cleaned copy of the Tashkeela corpus.
 
 To type with Mutawazin in other programs, use the files for Windows, Mac and Linux in [`public/downloads`](public/downloads). The [instructions](public/downloads/README.txt) say how, and how they differ from the original files.
 
